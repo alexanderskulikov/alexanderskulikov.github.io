@@ -635,6 +635,76 @@
         height: 13em;
       }
 
+      .high-school-slide h2 {
+        margin: 0 0 0.4em;
+      }
+
+      .high-school-slide .ai-photo-grid {
+        max-width: 1100px;
+        margin-top: 0;
+      }
+
+      .high-school-slide .photo-row img {
+        height: 10.5em;
+      }
+
+      .high-school-copy {
+        display: grid;
+        gap: 0.45em;
+        margin-top: 1.1em;
+      }
+
+      .high-school-copy p {
+        max-width: none;
+        margin: 0;
+        color: var(--ink);
+        font-size: 1.65em;
+        line-height: 1.35;
+      }
+
+      .high-school-copy a {
+        color: var(--purple-dark);
+        text-decoration: underline;
+        text-underline-offset: 0.15em;
+      }
+
+      .high-school-copy .sponsor-request,
+      .acts-sponsorship .sponsor-request {
+        color: var(--purple-dark);
+        font-weight: 700;
+      }
+
+      .acts-sponsorship {
+        display: grid;
+        grid-template-columns: 190px minmax(0, 1fr);
+        align-items: center;
+        gap: 2.5em;
+        margin-top: 1em;
+      }
+
+      .acts-nup-logo {
+        display: block;
+        width: 190px;
+        height: auto;
+      }
+
+      .acts-sponsorship p {
+        max-width: none;
+        margin: 0;
+        color: var(--ink);
+        font-size: 1.45em;
+        line-height: 1.35;
+      }
+
+      .acts-sponsorship p + p {
+        margin-top: 0.35em;
+      }
+
+      .acts-sponsorship strong {
+        color: var(--purple-dark);
+        white-space: nowrap;
+      }
+
       .acts-slide h2 {
         margin: 0 0 0.35em;
         font-size: 3.6em;
@@ -642,6 +712,9 @@
 
       .acts-photos {
         display: grid;
+        width: 100%;
+        max-width: 1100px;
+        margin: 0 auto;
         grid-template-columns: 1.549fr 1fr;
         gap: 1em;
         align-items: start;
@@ -1139,6 +1212,13 @@
           line-height: 1.5;
         }
 
+        .reveal .high-school-copy p,
+        .reveal .acts-sponsorship p {
+          margin: 0;
+          font-size: 17px;
+          line-height: 1.5;
+        }
+
         .reveal .sponsorship-amount {
           font-size: 64px;
           line-height: 1;
@@ -1223,6 +1303,15 @@
       }
 
       @media (max-width: 600px) {
+        .acts-sponsorship {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 20px;
+        }
+
+        .acts-nup-logo {
+          width: 160px;
+        }
+
         .reveal .self-intro-grid,
         .reveal .program-layout,
         .reveal .career-layout,
@@ -1404,33 +1493,6 @@
             </div>
           </section>
 
-          <section class="slide content-slide">
-            <h2>High Schoolers</h2>
-            <div class="ai-photo-grid">
-              <picture>
-                <source media="(max-width: 600px)" srcset="../csai-assets/images/clubs-mobile.jpg">
-                <img class="wide-photo" src="https://alexanderskulikov.github.io/csai-assets/images/clubs.jpg" alt="JetBrains Academy Youth Math Club, Youth Coder Club and Youth AI Club">
-              </picture>
-              <div class="photo-row">
-                <img src="../csai-assets/images/ioai26.jpg" alt="IOAI 2026">
-                <img src="../csai-assets/images/ai26.JPG" alt="AI 2026">
-              </div>
-            </div>
-          </section>
-
-          <section class="slide content-slide acts-slide">
-            <h2>Algorithm and Code <br>Training School</h2>
-            <div class="acts-photos">
-              <img src="../csai-assets/images/acts2026.jpg" alt="ACTS 2026 participants working in a classroom">
-              <img src="../csai-assets/images/acts2026_2.jpg" alt="ACTS 2026 participants and mentors working together">
-            </div>
-            <div class="acts-facts">
-              <p><strong>7 camps</strong> in 2024-2026, <strong>300 participants</strong></p>
-              <p class="acts-result">25% of IOI 2026 winners are campers!</p>
-              <p><strong>Top universities:</strong> Cambridge, Constructor, Delft, École polytechnique, Harvard, MIT, NUP</p>
-            </div>
-          </section>
-
           <section class="slide content-slide partnership-slide">
             <h2>Partnership proposal</h2>
             <img class="partnership-photo" src="../csai-assets/images/2026_opening_2.jpeg" alt="Students at the 2026 opening event">
@@ -1446,6 +1508,44 @@
                   <li>Teach courses and mentor projects</li>
                   <li>We invite sponsors contributing €500K or more to join the program board</li>
                 </ul>
+              </div>
+            </div>
+          </section>
+
+          <section class="slide content-slide high-school-slide">
+            <h2>High Schoolers</h2>
+            <div class="ai-photo-grid">
+              <picture>
+                <source media="(max-width: 600px)" srcset="../csai-assets/images/clubs-mobile.jpg">
+                <img class="wide-photo" src="https://alexanderskulikov.github.io/csai-assets/images/clubs.jpg" alt="JetBrains Academy Youth Math Club, Youth Coder Club and Youth AI Club">
+              </picture>
+              <div class="photo-row">
+                <img src="../csai-assets/images/ioai26.jpg" alt="IOAI 2026">
+                <img src="../csai-assets/images/ai26.JPG" alt="AI 2026">
+              </div>
+            </div>
+            <div class="high-school-copy">
+              <p>We train <a href="https://caio.cy/en/cyprus-ai-team" target="_blank" rel="noopener noreferrer">Cyprus’s national school team for IOAI</a>.</p>
+              <p class="sponsor-request">We are looking for sponsors to support the team’s travel.</p>
+            </div>
+          </section>
+
+          <section class="slide content-slide acts-slide">
+            <h2>Algorithm and Code <br>Training School</h2>
+            <div class="acts-photos">
+              <img src="../csai-assets/images/acts2026.jpg" alt="ACTS 2026 participants working in a classroom">
+              <img src="../csai-assets/images/acts2026_2.jpg" alt="ACTS 2026 participants and mentors working together">
+            </div>
+            <div class="acts-facts">
+              <p><strong>7 camps</strong> in 2024-2026, <strong>300 participants</strong></p>
+              <p class="acts-result">25% of IOI 2026 winners are campers!</p>
+              <p><strong>Top universities:</strong> Cambridge, Constructor, Delft, École polytechnique, Harvard, MIT, NUP</p>
+            </div>
+            <div class="acts-sponsorship">
+              <img class="acts-nup-logo" src="../csai-assets/images/nup-logo.png" alt="Neapolis University Pafos">
+              <div>
+                <p class="sponsor-request">We are looking for sponsors to help us run future camps.</p>
+                <p>Sponsorship packages: <strong>€5K, €10K, €25K, and €50K</strong></p>
               </div>
             </div>
           </section>
