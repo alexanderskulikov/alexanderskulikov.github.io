@@ -27,6 +27,7 @@
         --line: #ddd8f0;
         --purple: #6d5cff;
         --purple-dark: #3f347f;
+        --sponsorship: #a33247;
         --violet-soft: #ece8ff;
         --lime: #c9ff7a;
         --shadow: 0 22px 60px rgba(23, 20, 42, 0.2);
@@ -670,7 +671,7 @@
 
       .high-school-copy .sponsor-request,
       .acts-sponsorship .sponsor-request {
-        color: var(--purple-dark);
+        color: var(--sponsorship);
         font-weight: 700;
       }
 
@@ -701,7 +702,59 @@
       }
 
       .acts-sponsorship strong {
+        white-space: nowrap;
+      }
+
+      .reveal .sponsorship-packages,
+      .reveal .sponsorship-terms {
+        color: var(--sponsorship);
+      }
+
+      .icpc-camp-slide h2 {
+        margin: 0 0 0.4em;
+      }
+
+      .icpc-camp-photo {
+        display: block;
+        width: 100%;
+        height: 21.5em;
+        border-radius: 8px;
+        object-fit: cover;
+        object-position: center 65%;
+        box-shadow: var(--shadow);
+      }
+
+      .icpc-camp-copy {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 3em;
+        align-items: start;
+        margin-top: 1.4em;
+      }
+
+      .icpc-camp-copy p {
+        max-width: none;
+        margin: 0;
+        color: var(--ink);
+        font-size: 1.75em;
+        line-height: 1.35;
+      }
+
+      .icpc-camp-copy a {
         color: var(--purple-dark);
+        text-decoration: underline;
+        text-underline-offset: 0.15em;
+      }
+
+      .icpc-camp-copy .icpc-camp-link {
+        margin-top: 0.6em;
+        font-size: 1.45em;
+      }
+
+      .icpc-camp-prices {
+        display: block;
+        margin-top: 0.2em;
+        font-size: 1.4em;
         white-space: nowrap;
       }
 
@@ -849,7 +902,7 @@
 
       .reveal .sponsorship-amount {
         margin: 0;
-        color: var(--purple);
+        color: var(--sponsorship);
         font-size: 7em;
         font-weight: 700;
         line-height: 1;
@@ -1212,8 +1265,19 @@
           line-height: 1.5;
         }
 
+        .icpc-camp-photo {
+          height: auto;
+        }
+
+        .icpc-camp-copy {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 24px;
+          margin-top: 24px;
+        }
+
         .reveal .high-school-copy p,
-        .reveal .acts-sponsorship p {
+        .reveal .acts-sponsorship p,
+        .reveal .icpc-camp-copy p {
           margin: 0;
           font-size: 17px;
           line-height: 1.5;
@@ -1499,14 +1563,14 @@
             <div class="partnership-layout">
               <div>
                 <p class="sponsorship-amount">€25K</p>
-                <p>per student per year</p>
+                <p class="sponsorship-terms">per student per year</p>
               </div>
               <div>
                 <h3>Value for sponsors</h3>
                 <ul>
                   <li>Offer students internships and hire them</li>
                   <li>Teach courses and mentor projects</li>
-                  <li>We invite sponsors contributing €500K or more to join the program board</li>
+                  <li class="sponsorship-terms">We invite sponsors contributing €500K or more to join the program board</li>
                 </ul>
               </div>
             </div>
@@ -1545,8 +1609,20 @@
               <img class="acts-nup-logo" src="../csai-assets/images/nup-logo.png" alt="Neapolis University Pafos">
               <div>
                 <p class="sponsor-request">We are looking for sponsors to help us run future camps.</p>
-                <p>Sponsorship packages: <strong>€5K, €10K, €25K, and €50K</strong></p>
+                <p class="sponsorship-packages">Sponsorship packages: <strong>€5K, €10K, €25K, and €50K</strong></p>
               </div>
+            </div>
+          </section>
+
+          <section id="icpc-pafos-camp" class="slide content-slide icpc-camp-slide">
+            <h2>ICPC Pafos Camp</h2>
+            <img class="icpc-camp-photo" src="../csai-assets/images/icpc-pafos-camp-2026.jpg" alt="ICPC Pafos Camp participants outside Neapolis University Pafos">
+            <div class="icpc-camp-copy">
+              <div>
+                <p>We will welcome <strong>Europe’s top 20 teams</strong>, invited after the European final.</p>
+                <p class="icpc-camp-link"><a href="https://lp.jetbrains.com/pafos-camp-2026/" target="_blank" rel="noopener noreferrer">Explore the 2026 camp</a></p>
+              </div>
+              <p class="sponsorship-packages">Sponsorship packages<strong class="icpc-camp-prices">€10K, €20K, and €30K</strong></p>
             </div>
           </section>
       </div>
